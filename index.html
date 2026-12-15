@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <!-- Add this to your HTML <head> -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/dseg@0.46.0/css/dseg.css">
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div class="scoreboard">
+            <div class="part">
+                <h2 class="title">HOME</h2>
+                <div class="box">
+                    <h1 id="home-score" class="score">0</h1>
+                </div>
+                <button onclick="homeIncrementByOne()">+1</button>
+                <button onclick="homeIncrementByTwo()">+2</button>
+                <button onclick="homeIncrementByThree()">+3</button>
+            </div>
+            <div class="part">
+                <h2 class="title">GUEST</h2>
+                <div class="box">
+                    <h1 id="guest-score" class="score">0</h1>
+                </div>
+                <button onclick="guestIncrementByOne()">+1</button>
+                <button onclick="guestIncrementByTwo()">+2</button>
+                <button onclick="guestIncrementByThree()">+3</button>
+            </div>
+            
+        </div>
+            <button id="new-game" onclick="newGame()">New game</button>
+            <script src="index.js"></script>
+    </body>
+</html>
